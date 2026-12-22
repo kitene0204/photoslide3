@@ -1,0 +1,67 @@
+import type { MediaItem } from '../types';
+
+export const DEMO_MEDIA_ITEMS: MediaItem[] = [
+  {
+    id: 'demo-kyoto-sunset',
+    name: '01_Kyoto_Golden_Hour.jpg',
+    title: '교토의 해 질 녘 골목',
+    url: '/src/assets/images/demo_kyoto_sunset_1797921993956.jpg',
+    kind: 'image',
+    lastModified: new Date('2026-10-18T17:42:00').getTime(),
+    dateLabel: '2026. 10. 18',
+    folderPath: 'Autumn Memories',
+    isDemo: true,
+  },
+  {
+    id: 'demo-jeju-coast',
+    name: '02_Jeju_Basalt_Morning.jpg',
+    title: '안개 낀 제주의 아침 바다',
+    url: '/src/assets/images/demo_jeju_coast_1797921992439.jpg',
+    kind: 'image',
+    lastModified: new Date('2026-10-21T07:15:00').getTime(),
+    dateLabel: '2026. 10. 21',
+    folderPath: 'Autumn Memories',
+    isDemo: true,
+  },
+  {
+    id: 'demo-cafe-window',
+    name: '03_Sunlit_Pour_Over.jpg',
+    title: '오후 햇살이 머문 커피 테이블',
+    url: '/src/assets/images/demo_cafe_window_1797921996290.jpg',
+    kind: 'image',
+    lastModified: new Date('2026-11-03T14:20:00').getTime(),
+    dateLabel: '2026. 11. 03',
+    folderPath: 'Autumn Memories',
+    isDemo: true,
+  },
+  {
+    id: 'demo-alpine-train',
+    name: '04_Alpine_Viaduct_Train.jpg',
+    title: '단풍 협곡을 가로지르는 열차',
+    url: '/src/assets/images/demo_alpine_train_1797921996917.jpg',
+    kind: 'image',
+    lastModified: new Date('2026-11-12T16:05:00').getTime(),
+    dateLabel: '2026. 11. 12',
+    folderPath: 'Autumn Memories',
+    isDemo: true,
+  },
+  {
+    id: 'demo-seoul-rain',
+    name: '05_Seoul_After_Rain.jpg',
+    title: '비 개인 연남동의 저녁',
+    url: '/src/assets/images/demo_seoul_night_rain_1797921995533.jpg',
+    kind: 'image',
+    lastModified: new Date('2026-11-28T20:30:00').getTime(),
+    dateLabel: '2026. 11. 28',
+    folderPath: 'Autumn Memories',
+    isDemo: true,
+  },
+];
+
+export const MOOD_SEARCH_PRESETS: Array<{ label: string; query: string }> = [
+  { label: '재즈 피아노', query: '재즈 피아노 잔잔한 카페 음악' },
+  { label: '지브리 피아노', query: '지브리 OST 피아노 모음' },
+  { label: '비 오는 날 Lo-fi', query: 'rainy day lofi hip hop chill' },
+  { label: '어쿠스틱 카페', query: '잔잔한 어쿠스틱 기타 연주곡' },
+  { label: '클래식 실내악', query: '평온한 클래식 피아노 첼로 연주' },
+];

@@ -1,0 +1,6 @@
+{
+  "name": "FrameTone",
+  "description": "로컬 폴더의 사진과 영상을 감성 템플릿으로 감상하며 YouTube 배경음악 검색과 재생시간을 자유롭게 조절하는 슬라이드쇼 웹앱",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
