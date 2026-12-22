@@ -29,6 +29,15 @@ export type AudioPolicy = 'bgm_only' | 'video_priority' | 'mix';
 
 export type GalleryTone = 'light' | 'dark';
 
+export type FontPreset =
+  | 'default'
+  | 'gowun'
+  | 'omyu'
+  | 'paperlogy'
+  | 'cafe24'
+  | 'maruburi'
+  | 'gmarket';
+
 export type SortMode = 'name' | 'date_desc' | 'date_asc' | 'custom';
 
 export interface YouTubeTrack {
@@ -50,6 +59,7 @@ export interface OverlaySettings {
 export interface StudioSettings {
   template: TemplateId;
   galleryTone: GalleryTone;
+  fontPreset: FontPreset;
   transition: TransitionType;
   transitionSpeed: TransitionSpeed;
   photoDurationSec: number;
@@ -67,6 +77,7 @@ export interface StudioSettings {
 export const DEFAULT_STUDIO_SETTINGS: StudioSettings = {
   template: 'cinematic',
   galleryTone: 'light',
+  fontPreset: 'default',
   transition: 'crossfade',
   transitionSpeed: 'normal',
   photoDurationSec: 5,

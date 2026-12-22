@@ -143,6 +143,21 @@ export function TemplateStage({
 
   const indexLabel = `${String(currentIndex + 1).padStart(2, '0')} / ${String(totalActive).padStart(2, '0')}`;
 
+  const titleFontClass =
+    settings.fontPreset === 'gowun'
+      ? 'font-noonnu-gowun'
+      : settings.fontPreset === 'omyu'
+      ? 'font-noonnu-omyu'
+      : settings.fontPreset === 'paperlogy'
+      ? 'font-noonnu-paperlogy'
+      : settings.fontPreset === 'cafe24'
+      ? 'font-noonnu-cafe24'
+      : settings.fontPreset === 'maruburi'
+      ? 'font-noonnu-maruburi'
+      : settings.fontPreset === 'gmarket'
+      ? 'font-noonnu-gmarket'
+      : 'font-display';
+
   const renderMediaElement = (extraClass: string, allowKenBurns: boolean) => {
     if (!currentItem) return null;
 
@@ -270,7 +285,7 @@ export function TemplateStage({
                 )}
               </div>
               {settings.overlays.showTitle && (
-                <h2 className="font-display text-2xl sm:text-4xl font-semibold text-white tracking-tight text-balance drop-shadow-sm max-w-2xl">
+                <h2 className={`${titleFontClass} text-2xl sm:text-4xl font-semibold text-white tracking-tight text-balance drop-shadow-sm max-w-2xl`}>
                   {currentItem.title}
                 </h2>
               )}
@@ -305,7 +320,7 @@ export function TemplateStage({
             <div className="mt-4 sm:mt-5 flex items-end justify-between gap-4 px-1">
               <div className="min-w-0">
                 {settings.overlays.showTitle && (
-                  <p className="font-display italic text-lg sm:text-xl text-[#1C1B19] truncate">
+                  <p className={`${titleFontClass} ${settings.fontPreset === 'default' ? 'italic' : ''} text-lg sm:text-xl text-[#1C1B19] truncate`}>
                     {currentItem.title}
                   </p>
                 )}
@@ -351,7 +366,7 @@ export function TemplateStage({
               <div className="mt-5 w-full flex items-baseline justify-between gap-6 border-t pt-3.5 border-current/12">
                 <div className="min-w-0">
                   {settings.overlays.showTitle && (
-                    <h2 className="font-display text-lg sm:text-xl font-medium truncate">
+                    <h2 className={`${titleFontClass} text-lg sm:text-xl font-medium truncate`}>
                       {currentItem.title}
                     </h2>
                   )}
@@ -398,7 +413,7 @@ export function TemplateStage({
             {(settings.overlays.showTitle || settings.overlays.showDate) && (
               <div className="mt-4 text-center max-w-xl px-4">
                 {settings.overlays.showTitle && (
-                  <h2 className="text-base sm:text-lg font-semibold text-white tracking-tight truncate">
+                  <h2 className={`${titleFontClass} text-base sm:text-lg font-semibold text-white tracking-tight truncate`}>
                     {currentItem.title}
                   </h2>
                 )}
@@ -428,7 +443,7 @@ export function TemplateStage({
                 <p className="text-xs text-[#E5B85C] font-mono-num mb-3">{currentItem.dateLabel}</p>
               )}
               {settings.overlays.showTitle && (
-                <h2 className="font-display text-2xl sm:text-4xl font-semibold leading-tight text-balance text-[#F4F4F5]">
+                <h2 className={`${titleFontClass} text-2xl sm:text-4xl font-semibold leading-tight text-balance text-[#F4F4F5]`}>
                   {currentItem.title}
                 </h2>
               )}

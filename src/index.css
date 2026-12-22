@@ -1,5 +1,78 @@
 @import "tailwindcss";
 
+/* 눈누(Noonnu) 상업용 무료 웹폰트 3종 */
+@font-face {
+  font-family: 'GowunBatang';
+  src: url('https://fastly.jsdelivr.net/gh/projectnoonnu/noonfonts_2108@1.1/GowunBatang-Regular.woff') format('woff');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'GowunBatang';
+  src: url('https://fastly.jsdelivr.net/gh/projectnoonnu/noonfonts_2108@1.1/GowunBatang-Bold.woff') format('woff');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'omyu_pretty';
+  src: url('https://fastly.jsdelivr.net/gh/projectnoonnu/noonfonts_2304-01@1.0/omyu_pretty.woff2') format('woff2');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Paperlogy';
+  src: url('https://fastly.jsdelivr.net/gh/projectnoonnu/2408-3@1.0/Paperlogy-4Regular.woff2') format('woff2');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Paperlogy';
+  src: url('https://fastly.jsdelivr.net/gh/projectnoonnu/2408-3@1.0/Paperlogy-6SemiBold.woff2') format('woff2');
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Cafe24Oneprettynight';
+  src: url('https://fastly.jsdelivr.net/gh/projectnoonnu/noonfonts_twelve@1.1/Cafe24Oneprettynight.woff') format('woff');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'MaruBuri';
+  src: url('https://fastly.jsdelivr.net/gh/projectnoonnu/noonfonts_20-10-21@1.0/MaruBuri-Regular.woff') format('woff');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'GmarketSans';
+  src: url('https://fastly.jsdelivr.net/gh/projectnoonnu/noonfonts_2001@1.1/GmarketSansMedium.woff') format('woff');
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'GmarketSans';
+  src: url('https://fastly.jsdelivr.net/gh/projectnoonnu/noonfonts_2001@1.1/GmarketSansBold.woff') format('woff');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
 @layer base {
   :root {
     --font-display: 'Playfair Display', 'Noto Sans KR', Georgia, serif;
@@ -17,6 +90,30 @@
 
 .font-display {
   font-family: var(--font-display);
+}
+
+.font-noonnu-gowun {
+  font-family: 'GowunBatang', 'Playfair Display', serif;
+}
+
+.font-noonnu-omyu {
+  font-family: 'omyu_pretty', 'Noto Sans KR', sans-serif;
+}
+
+.font-noonnu-paperlogy {
+  font-family: 'Paperlogy', 'Plus Jakarta Sans', 'Noto Sans KR', sans-serif;
+}
+
+.font-noonnu-cafe24 {
+  font-family: 'Cafe24Oneprettynight', 'Noto Sans KR', serif;
+}
+
+.font-noonnu-maruburi {
+  font-family: 'MaruBuri', 'Playfair Display', serif;
+}
+
+.font-noonnu-gmarket {
+  font-family: 'GmarketSans', 'Plus Jakarta Sans', 'Noto Sans KR', sans-serif;
 }
 
 .font-mono-num {

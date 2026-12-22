@@ -18,6 +18,7 @@ import {
 import { MOOD_SEARCH_PRESETS } from '../data/demoMedia';
 import type {
   AudioPolicy,
+  FontPreset,
   MediaItem,
   StudioSettings,
   TemplateId,
@@ -60,6 +61,21 @@ const TEMPLATE_OPTIONS: Array<{
 
 const PHOTO_PRESETS = [2, 3, 5, 8, 10, 15];
 const VIDEO_MAX_PRESETS = [5, 10, 15, 30];
+
+const FONT_OPTIONS: Array<{
+  id: FontPreset;
+  name: string;
+  desc: string;
+  previewClass: string;
+}> = [
+  { id: 'default', name: '기본 에디토리얼', desc: 'Playfair · Noto Sans', previewClass: 'font-display' },
+  { id: 'gowun', name: '고운바탕', desc: '눈누 · 서정적 명조', previewClass: 'font-noonnu-gowun' },
+  { id: 'omyu', name: '오뮤 다예쁨체', desc: '눈누 · 감성 손글씨', previewClass: 'font-noonnu-omyu' },
+  { id: 'paperlogy', name: '페이퍼로지', desc: '눈누 · 모던 산세리프', previewClass: 'font-noonnu-paperlogy' },
+  { id: 'cafe24', name: '카페24 고운밤', desc: '눈누 · 밤편지 필기체', previewClass: 'font-noonnu-cafe24' },
+  { id: 'maruburi', name: '마루 부리', desc: '눈누 · 따뜻한 부리체', previewClass: 'font-noonnu-maruburi' },
+  { id: 'gmarket', name: 'G마켓 산스', desc: '눈누 · 선명한 지오메트릭', previewClass: 'font-noonnu-gmarket' },
+];
 
 export function ControlSidebar({
   settings,
@@ -291,6 +307,33 @@ export function ControlSidebar({
                   </div>
                 </div>
               )}
+            </div>
+
+            {/* Noonnu Web Font Selector */}
+            <div className="pt-4 border-t border-[#27272A]">
+              <h3 className="text-xs font-semibold text-[#A1A1AA] mb-3">글꼴 스타일 (눈누 웹폰트)</h3>
+              <div className="grid grid-cols-2 gap-1.5">
+                {FONT_OPTIONS.map((font) => {
+                  const selected = settings.fontPreset === font.id;
+                  return (
+                    <button
+                      key={font.id}
+                      type="button"
+                      onClick={() => onUpdateSettings({ fontPreset: font.id })}
+                      className={`text-left py-2.5 px-3 rounded-lg border transition-colors ${
+                        selected
+                          ? 'bg-[#1B1B1F] border-[#E5B85C] text-[#F4F4F5]'
+                          : 'bg-[#0F0F12] border-[#27272A] text-[#A1A1AA] hover:text-[#F4F4F5] hover:border-[#3F3F46]'
+                      }`}
+                    >
+                      <p className={`${font.previewClass} text-sm font-medium text-[#F4F4F5] truncate`}>
+                        {font.name}
+                      </p>
+                      <p className="text-[11px] text-[#A1A1AA] truncate mt-0.5">{font.desc}</p>
+                    </button>
+                  );
+                })}
+              </div>
             </div>
 
             {/* Transition Effect */}
